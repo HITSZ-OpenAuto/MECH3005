@@ -1,9 +1,12 @@
 course_name = "机电系统控制基础"
 course_code = "MECH3005"
 repo_type = "normal"
-description = "2025 秋，本课程由两位老师分别讲授半学期课程。"
+description = ""
 
 [lecturers]
+
+[[lecturers.intro]]
+content = "2025 秋，本课程由两位老师分别讲授半学期课程。"
 
 [[lecturers.items]]
 name = "包斌"
@@ -12,19 +15,14 @@ name = "包斌"
 name = "王昕"
 
 [[sections]]
-title = "在线资源"
-
-[[sections.items]]
-content = "- [Nyquist 判据更常用的方法 (Bilibili)](https://www.bilibili.com/video/BV1ikWneMEhc/)：课本介绍的 Nyquist 判据方法不是很好用，推荐参考此视频。"
-
-[[sections]]
 title = "关于考试"
 
 [[sections.items]]
 content = "2025 秋考试不算很难，总分平均分估计有 90 分。"
+author = { name = "IcyDesert", link = "https://github.com/IcyDesert", date = "2026-01" }
 
 [[sections]]
-title = "平时分与选做题"
+title = "学习建议"
 
 [[sections.items]]
 content = """
@@ -32,3 +30,4 @@ content = """
 
 课本介绍的 Nyquist 判据方法不是很好用，学有余力~~或者根本没学~~的同学可以参考自动化[更常用的方法](https://www.bilibili.com/video/BV1ikWneMEhc/)。
 """
+author = { name = "IcyDesert", link = "https://github.com/IcyDesert", date = "2026-01" }
